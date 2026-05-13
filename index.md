@@ -1,8 +1,3 @@
-# Hello World
+# This is my personal website
 
-This is my index.md file
-
-# Groceries
-
-- milk
-- cookies
+I am an Assessment Librarian at SDSU
